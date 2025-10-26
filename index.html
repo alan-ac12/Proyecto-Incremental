@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera pagina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Hola Mundo</h1>
+
+        <!-- Menu -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="#sobre_mi">Sobre Mi</a></li>
+                <li><a href="#intereses">Intereses</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="container">
+        <main>
+
+            <section id="sobre_mi">
+                <img src="images/imagen.jpg" alt="Imagen de Super Mario" title="Super Mario Bros">
+
+                <h2>Un Subtitulo Interesante</h2>
+                <p>Este es un párrafo de texto que describe brevemente mi primera incursión en HTML5.</p>
+                <p>Estoy aprendiendo a estructurar contenido web.</p>
+
+            </section>
+
+
+            <div class="flexcontainer">
+                <section id="intereses">
+                    <h3>Mis intereses principales incluyen:</h3>
+                    <ul>
+                        <li>Desarrollo Web</li>
+                        <li>Inteligencia Artificial</li>
+                        <li>Diseño Gráfico</li>
+                    </ul>
+                </section>
+
+                <section id="horarios">
+                    <!-- TABLA -->
+                    <h3>Mis horarios de estudio</h3>
+                    <table>
+                        <tr>
+                            <th>Día</th>
+                            <th>Hora</th>
+                            <th>Actividad</th>
+                        </tr>
+                        <tr>
+                            <td>Lunes</td>
+                            <td>6:00 PM</td>
+                            <td>Clases de Programación</td>
+                        </tr>
+                        <tr>
+                            <td>Miércoles</td>
+                            <td>6:00 PM</td>
+                            <td>Práctica de Laboratorio</td>
+                        </tr>
+                    </table>
+                </section>
+            </div>
+
+            <section id="contacto">
+                <!-- FORMULARIO -->
+                <h3>Déjame tu comentario</h3>
+                <form id="formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo" required>
+
+                    <label for="comentario">Comentario:</label>
+                    <textarea id="comentario" name="comentario" rows="4"></textarea>
+
+                    <button id="boton" type="submit">Enviar</button>
+                </form>
+            </section>
+        </main>
+        <label for="Tarjeta">Añade tu Tarjeta</label>
+        <button id="añadirTarjeta">Añadir Tarjeta</button>
+        <div id="contenedorTarjetas"></div>
+    </div>
+    
+    <div id="contenedorComentarios"></div>
+
+    <footer>
+        <p id="info">Para más información, visita mi
+            <a href="https://www.wikipedia.org/" target="_blank">sitio web personal</a>.
+        </p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

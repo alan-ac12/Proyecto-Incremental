@@ -1,0 +1,141 @@
+/* ============================
+   Estilos generales
+============================ */
+body {
+    font-family: Georgia, serif; /* Fuente de todo el contenido de la página */
+    margin: 20px; /* Espacio fuera del borde del body */
+    background: linear-gradient(135deg, #f9f9fc, #eef3f8); /* Degradado de fondo diagonal */
+    color: #333; /* Color de texto general */
+    line-height: 1.6; /* Altura de línea para mejorar legibilidad */
+}
+
+/* ============================
+   Encabezados
+============================ */
+h1 {
+    color: #0077cc; /* Color azul para el título principal */
+    text-align: center; /* Centrar el texto */
+    margin-bottom: 20px; /* Espacio debajo del h1 */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1); /* Sombra suave para dar profundidad */
+}
+
+h2, h3 {
+    color: #444; /* Color gris oscuro para subtítulos */
+    margin-top: 20px; /* Espacio por encima del encabezado */
+    border-left: 4px solid #0077cc; /* Línea azul a la izquierda para destacar */
+    padding-left: 8px; /* Separación entre el borde y el texto */
+}
+
+/* ============================
+   Enlaces
+============================ */
+a {
+    color: #0077cc; /* Color azul para enlaces */
+    text-decoration: none; /* Sin subrayado por defecto */
+    font-weight: bold; /* Texto en negrita */
+}
+a:hover {
+    color: #005fa3; /* Cambia a un azul más oscuro al pasar el mouse */
+    text-decoration: underline; /* Subraya el enlace al pasar el mouse */
+}
+
+/* ============================
+   Imagen
+============================ */
+img {
+    display: block; /* Hace que la imagen se comporte como bloque */
+    margin: 15px auto; /* Centra la imagen horizontalmente y margen arriba/abajo */
+    border-radius: 10px; /* Bordes redondeados de la imagen */
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1); /* Sombra ligera para dar profundidad */
+}
+
+/* ============================
+   Listas
+============================ */
+ul {
+    background: white; /* Fondo blanco para la lista */
+    padding: 15px 25px; /* Espacio interno */
+    border-radius: 8px; /* Bordes redondeados */
+    max-width: 400px; /* Máximo ancho de la lista */
+    margin: 10px auto; /* Centrar la lista horizontalmente y margen arriba/abajo */
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1); /* Sombra ligera */
+}
+ul li {
+    padding: 6px 0; /* Espacio entre cada elemento de la lista */
+}
+
+/* ============================
+   Tablas
+============================ */
+table {
+    width: 85%; /* Ancho de la tabla relativo al contenedor */
+    border-collapse: collapse; /* Quita los espacios entre bordes de celdas */
+    margin: 20px auto; /* Centra la tabla y espacio arriba/abajo */
+    background: white; /* Fondo blanco para la tabla */
+    border-radius: 8px; /* Bordes redondeados de la tabla */
+    overflow: hidden; /* Evita que el contenido sobresalga */
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
+}
+th, td {
+    border: 1px solid #ddd; /* Bordes de celdas en color gris claro */
+    text-align: center; /* Centrar contenido dentro de la celda */
+    padding: 10px; /* Espacio interno de celdas */
+}
+th {
+    background: #0077cc; /* Fondo azul para encabezados */
+    color: white; /* Texto blanco */
+    text-transform: uppercase; /* Texto en mayúsculas */
+}
+tr:nth-child(even) {
+    background: #f9f9f9; /* Color de fondo alterno en filas pares */
+}
+
+/* ============================
+   Formulario
+============================ */
+form {
+    background: white; /* Fondo blanco del formulario */
+    padding: 20px; /* Espacio interno */
+    border-radius: 8px; /* Bordes redondeados */
+    width: 60%; /* Ancho del formulario */
+    margin: 25px auto; /* Centrar horizontalmente y margen arriba/abajo */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1); /* Sombra para profundidad */
+}
+label {
+    font-weight: bold; /* Etiquetas en negrita */
+    display: block; /* Cada label ocupa una línea completa */
+    margin-top: 10px; /* Espacio encima de cada label */
+}
+
+/* Inputs, textarea y botones */
+input, textarea, button {
+    width: 100%; /* Ocupa todo el ancho del formulario */
+    padding: 10px; /* Espacio interno */
+    margin-top: 6px; /* Espacio encima del elemento */
+    border: 1px solid #ccc; /* Borde gris claro */
+    border-radius: 5px; /* Bordes redondeados */
+    font-size: 15px; /* Tamaño de letra */
+    box-sizing: border-box; /* Incluye padding y borde dentro del ancho */
+}
+
+input:focus, textarea:focus {
+    border-color: #0077cc; /* Borde azul al enfocar */
+    outline: none; /* Quita el contorno por defecto del navegador */
+    box-shadow: 0px 0px 5px rgba(0,119,204,0.3); /* Sombra ligera al enfocar */
+}
+
+button {
+    background: #0077cc; /* Color azul del botón */
+    color: white; /* Texto blanco */
+    border: none; /* Sin borde */
+    font-size: 16px; /* Tamaño de letra del botón */
+    font-weight: bold; /* Negrita */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+    margin-top: 15px; /* Margen superior */
+    box-sizing: border-box; /* Incluye padding dentro del ancho */
+}
+
+button:hover {
+    background: #005fa3; /* Azul más oscuro al pasar el mouse */
+}
+
